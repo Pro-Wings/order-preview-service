@@ -1,6 +1,6 @@
 package com.prowings.orderpreview.model;
 
-import java.math.BigDecimal;
+import java.util.List;
 
 import lombok.Getter;
 import lombok.Setter;
@@ -9,13 +9,10 @@ import lombok.Setter;
 @Setter
 public class OrderPreview {
 	
-    private Long productId;
-    private String productName;
-    private BigDecimal unitPrice;
-    private int quantity;
-    private Double totalPrice;
-    private Double discount;
-    private Double finalPrice;
+	private List<OrderLine> items;
+    private Double totalAmount;
+    private Double totalDiscount;
+    private Double finalAmount;
     private String message;
 
 }
